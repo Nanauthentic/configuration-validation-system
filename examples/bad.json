@@ -1,0 +1,12 @@
+{
+  "schemaKey": "default",
+  "config": {
+    "database": {
+      "host": "",
+      "port": 80
+    },
+    "service": {
+      "replicas": "two"
+    }
+  }
+}

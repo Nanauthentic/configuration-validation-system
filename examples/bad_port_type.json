@@ -1,0 +1,6 @@
+{
+    "schemaKey": "default",
+    "config": {
+      "database": { "host": "db.local", "port": "3306" }
+    }
+  }

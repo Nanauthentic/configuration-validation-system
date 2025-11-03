@@ -1,0 +1,7 @@
+{
+    "schemaKey": "default",
+    "config": {
+      "database": { "host": "", "port": 5432 },
+      "service": { "name": "backend", "replicas": 1 }
+    }
+  }

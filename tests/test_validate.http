@@ -1,0 +1,23 @@
+### Valid example
+POST http://127.0.0.1:8000/api/validate
+Content-Type: application/json
+
+{
+  "schemaKey": "default",
+  "config": {
+    "database": {"host":"127.0.0.1","port":3306},
+    "service": {"name":"demo","replicas":2}
+  }
+}
+
+### Invalid example
+POST http://127.0.0.1:8000/api/validate
+Content-Type: application/json
+
+{
+  "schemaKey": "default",
+  "config": {
+    "database": {"host":"", "port":80},
+    "service": {"replicas":"two"}
+  }
+}
